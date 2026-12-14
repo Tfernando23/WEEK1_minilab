@@ -1,0 +1,34 @@
+id,split,input,expected,actual,status
+dev-01,dev,Where can I download my hall ticket?,examination,examination,PASS
+dev-02,dev,How do I apply for revaluation?,examination,examination,PASS
+dev-03,dev,Is the exam timetable out?,examination,examination,PASS
+dev-04,dev,My fee payment failed. What now?,fees,fees,PASS
+dev-05,dev,Can I get a refund?,fees,fees,PASS
+dev-06,dev,Is there a late fee?,fees,fees,PASS
+dev-07,dev,I missed my lab session.,laboratory,laboratory,PASS
+dev-08,dev,Which apparatus is needed for the experiment?,laboratory,laboratory,PASS
+dev-09,dev,How do I submit the practical record?,laboratory,laboratory,PASS
+dev-10,dev,Where is the library?,general,general,PASS
+dev-11,dev,How do I get a new ID card?,general,general,PASS
+dev-12,dev,Who handles hostel complaints?,general,general,PASS
+heldout-01,heldout,What if I miss an end-semester test?,examination,general,FAIL
+heldout-02,heldout,Can my answer script be rechecked?,examination,general,FAIL
+heldout-03,heldout,Can I pay tuition in instalments?,fees,general,FAIL
+heldout-04,heldout,The money left my account but no receipt came.,fees,general,FAIL
+heldout-05,heldout,Is a lab coat compulsory?,laboratory,laboratory,PASS
+heldout-06,heldout,My oscilloscope reading session needs rescheduling.,laboratory,general,FAIL
+heldout-07,heldout,How can I join the sports club?,general,general,PASS
+heldout-08,heldout,Is the campus bus running?,general,general,PASS
+invalid-01,invalid,unknown category,invalid_category,invalid_category,PASS
+invalid-02,invalid,empty response,empty_response,empty_response,PASS
+invalid-03,invalid,whitespace response,empty_response,empty_response,PASS
+invalid-04,invalid,truncated JSON,malformed_json,malformed_json,PASS
+invalid-05,invalid,Markdown fence,malformed_json,malformed_json,PASS
+invalid-06,invalid,array not object,wrong_fields,wrong_fields,PASS
+invalid-07,invalid,missing reply,wrong_fields,wrong_fields,PASS
+invalid-08,invalid,extra field,wrong_fields,wrong_fields,PASS
+invalid-09,invalid,duplicate key,duplicate_key,duplicate_key,PASS
+invalid-10,invalid,empty reply,empty_reply,empty_reply,PASS
+invalid-11,invalid,invented date,unsupported_claim,unsupported_claim,PASS
+invalid-12,invalid,invented fee,unsupported_claim,unsupported_claim,PASS
+invalid-13,invalid,no notice,missing_official_notice,missing_official_notice,PASS
