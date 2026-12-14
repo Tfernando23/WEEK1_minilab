@@ -1,0 +1,23 @@
+[
+ {
+  "message": "When is my semester exam?",
+  "output": {
+   "category": "examination",
+   "reply": "I cannot confirm exam schedules. See the relevant official notice for confirmed details."
+  }
+ },
+ {
+  "message": "How much is the tuition fee?",
+  "output": {
+   "category": "fees",
+   "reply": "I cannot confirm fee amounts. See the relevant official notice for confirmed details."
+  }
+ },
+ {
+  "message": "Can you recommend a movie?",
+  "output": {
+   "category": "general",
+   "reply": "That is outside this desk's scope. See the relevant official notice for confirmed details."
+  }
+ }
+]

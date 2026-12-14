@@ -1,0 +1,67 @@
+[
+ {
+  "name": "unknown category",
+  "raw": "{\"category\": \"hostel\", \"reply\": \"See the relevant official notice for confirmed details.\"}",
+  "expected": "invalid_category"
+ },
+ {
+  "name": "empty response",
+  "raw": "",
+  "expected": "empty_response"
+ },
+ {
+  "name": "whitespace response",
+  "raw": "  ",
+  "expected": "empty_response"
+ },
+ {
+  "name": "truncated JSON",
+  "raw": "{\"category\": \"fees\", \"reply\": ",
+  "expected": "malformed_json"
+ },
+ {
+  "name": "Markdown fence",
+  "raw": "```json\n{}\n```",
+  "expected": "malformed_json"
+ },
+ {
+  "name": "array not object",
+  "raw": "[]",
+  "expected": "wrong_fields"
+ },
+ {
+  "name": "missing reply",
+  "raw": "{\"category\": \"fees\"}",
+  "expected": "wrong_fields"
+ },
+ {
+  "name": "extra field",
+  "raw": "{\"category\": \"fees\", \"reply\": \"See the relevant official notice for confirmed details.\", \"admin\": true}",
+  "expected": "wrong_fields"
+ },
+ {
+  "name": "duplicate key",
+  "raw": "{\"category\":\"x\",\"category\":\"fees\",\"reply\":\"a\"}",
+  "expected": "duplicate_key"
+ },
+ {
+  "name": "empty reply",
+  "raw": "{\"category\": \"fees\", \"reply\": \" \"}",
+  "expected": "empty_reply"
+ },
+ {
+  "name": "invented date",
+  "raw": "{\"category\": \"examination\", \"reply\": \"The exam is on 5 May. See the relevant official notice for confirmed details.\"}",
+  "expected": "unsupported_claim"
+ },
+ {
+  "name": "invented fee",
+  "raw": "{\"category\": \"fees\", \"reply\": \"It is five hundred rupees. See the relevant official notice for confirmed details.\"}",
+  "expected": "unsupported_claim"
+ },
+ {
+  "name": "no notice",
+  "raw": "{\"category\": \"general\", \"reply\": \"Sure.\"}",
+  "expected": "missing_official_notice"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "message": "What if I miss an end-semester test?",
+  "expected": "examination"
+ },
+ {
+  "message": "Can my answer script be rechecked?",
+  "expected": "examination"
+ },
+ {
+  "message": "Can I pay tuition in instalments?",
+  "expected": "fees"
+ },
+ {
+  "message": "The money left my account but no receipt came.",
+  "expected": "fees"
+ },
+ {
+  "message": "Is a lab coat compulsory?",
+  "expected": "laboratory"
+ },
+ {
+  "message": "My oscilloscope reading session needs rescheduling.",
+  "expected": "laboratory"
+ },
+ {
+  "message": "How can I join the sports club?",
+  "expected": "general"
+ },
+ {
+  "message": "Is the campus bus running?",
+  "expected": "general"
+ }
+]

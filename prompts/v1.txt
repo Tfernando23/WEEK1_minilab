@@ -1,0 +1,7 @@
+Classify the student message as examination, fees, laboratory or general.
+Reply with JSON containing "category" and "reply".
+
+{{examples}}
+
+Message: {{message}}
+Output:

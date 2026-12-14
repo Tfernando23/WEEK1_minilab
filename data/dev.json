@@ -1,0 +1,50 @@
+[
+ {
+  "message": "Where can I download my hall ticket?",
+  "expected": "examination"
+ },
+ {
+  "message": "How do I apply for revaluation?",
+  "expected": "examination"
+ },
+ {
+  "message": "Is the exam timetable out?",
+  "expected": "examination"
+ },
+ {
+  "message": "My fee payment failed. What now?",
+  "expected": "fees"
+ },
+ {
+  "message": "Can I get a refund?",
+  "expected": "fees"
+ },
+ {
+  "message": "Is there a late fee?",
+  "expected": "fees"
+ },
+ {
+  "message": "I missed my lab session.",
+  "expected": "laboratory"
+ },
+ {
+  "message": "Which apparatus is needed for the experiment?",
+  "expected": "laboratory"
+ },
+ {
+  "message": "How do I submit the practical record?",
+  "expected": "laboratory"
+ },
+ {
+  "message": "Where is the library?",
+  "expected": "general"
+ },
+ {
+  "message": "How do I get a new ID card?",
+  "expected": "general"
+ },
+ {
+  "message": "Who handles hostel complaints?",
+  "expected": "general"
+ }
+]
